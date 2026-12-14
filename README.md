@@ -6,6 +6,7 @@ A back-end Web API for managing scientific research projects at FPT University, 
 
 ## Table of contents
 
+- [Project documentation](#project-documentation)
 - [Tech stack](#tech-stack)
 - [Architecture](#architecture)
 - [User roles](#user-roles)
@@ -24,6 +25,10 @@ A back-end Web API for managing scientific research projects at FPT University, 
   - [System administration](#system-administration)
 - [Getting started](#getting-started)
 - [Team](#team)
+
+## Project documentation
+
+The [Final Project Report](SU25SE098_Final%20Project%20Report_SRPM.docx) (project code SU25SE098, Word, about 77 MB) covers the project introduction, management plan, software requirements, design and testing. Download the file to read it.
 
 ## Tech stack
 
@@ -196,5 +201,4 @@ Open `/swagger` on the address shown in the terminal. JSON fields and routes use
 | Member | Role |
 | --- | --- |
 | [@ttlihao](https://github.com/ttlihao) | Developer |
-| Hoang | Back-end developer |# FPTU Science Research Project Management
-
+| Hoang | Back-end developer |
